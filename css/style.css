@@ -138,6 +138,12 @@ h3 { font-size: 1.3rem; letter-spacing: 0.02em; }
   background-image:
     repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 40px, transparent 40px 80px);
 }
+.awning.has-photo {
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+}
+.awning.has-photo::before { display: none; }
 .awning-stripe {
   position: absolute;
   left: 0; right: 0; top: 0;
