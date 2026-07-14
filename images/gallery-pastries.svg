@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f7f0dd"/>
+  <ellipse cx="200" cy="235" rx="150" ry="18" fill="#d8cba0" opacity="0.6"/>
+  <ellipse cx="200" cy="228" rx="160" ry="26" fill="#ffffff" stroke="#e3d6ae" stroke-width="3"/>
+  <g>
+    <path d="M90 200 q10 -40 40 -45 q30 -5 35 25 q5 25 -20 35 q-35 12 -55 -15 Z" fill="#d9a35a"/>
+    <path d="M100 195 q10 -25 30 -30" stroke="#b97e3a" stroke-width="3" fill="none" opacity="0.6"/>
+    <circle cx="112" cy="188" r="3" fill="#e9d27a"/>
+    <circle cx="128" cy="180" r="3" fill="#e9d27a"/>
+    <circle cx="122" cy="200" r="3" fill="#e9d27a"/>
+  </g>
+  <g>
+    <path d="M180 210 q0 -35 30 -35 q30 0 30 35 q0 20 -30 22 q-30 -2 -30 -22 Z" fill="#5c3a24"/>
+    <path d="M190 195 q20 -10 40 0" stroke="#3a2416" stroke-width="2" fill="none" opacity="0.5"/>
+  </g>
+  <g>
+    <ellipse cx="290" cy="205" rx="38" ry="30" fill="#e7c98a"/>
+    <path d="M258 200 Q290 175 322 200" stroke="#c9a227" stroke-width="4" fill="none"/>
+    <path d="M270 210 Q290 195 310 210" stroke="#b9852f" stroke-width="3" fill="none" opacity="0.7"/>
+    <circle cx="270" cy="195" r="4" fill="#efe0b8"/>
+    <circle cx="310" cy="195" r="4" fill="#efe0b8"/>
+  </g>
+  <text x="200" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#5a4632">Fresh-Baked Morning Pastries</text>
+</svg>
